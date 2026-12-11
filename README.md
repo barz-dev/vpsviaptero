@@ -1,52 +1,62 @@
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:111111,50:242424,100:111111&text=BARZ%20VPS&fontColor=FFD43B&fontSize=65&fontAlignY=48&desc=Ubuntu%20Environment%20%7C%20SSH%20Access%20%7C%20Pterodactyl&descAlignY=72&descSize=14" width="100%" alt="BARZ VPS Banner"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=F5C542&center=true&vCenter=true&width=600&lines=Your+Linux+Environment%2C+Anywhere.;Powered+by+Ubuntu+%2B+PRoot+%2B+Node.js.;Built+for+Developers+by+BARZ." alt="Typing SVG"/>
-<br/>
-Lingkungan Ubuntu 22.04 LTS dengan akses SSH, berjalan di dalam container Node.js tanpa membutuhkan root asli.
-<br/>
-<a href="https://github.com/barz-dev/vpsviaptero">
-  <img src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://barz.web.id">
-  <img src="https://img.shields.io/badge/WEBSITE-BARZ-FFD43B?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website"/>
-</a>
-<br/><br/>
-<img src="https://img.shields.io/badge/NODE.JS-18%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/UBUNTU-22.04-E95420?style=flat-square&logo=ubuntu&logoColor=white"/>
-<img src="https://img.shields.io/badge/SSH2-ENABLED-black?style=flat-square&logo=gnubash&logoColor=white"/>
-<img src="https://img.shields.io/badge/PTERODACTYL-COMPATIBLE-0E4688?style=flat-square"/>
-<img src="https://img.shields.io/badge/ARCH-x86__64-gray?style=flat-square"/>
-<br/><sub>Developed with precision by <a href="https://github.com/barz-dev"><b>barz-dev</b></a></sub>
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:111111,50:242424,100:111111&text=BARZ%20VPS&fontColor=FFD43B&fontSize=65&fontAlignY=48&desc=Ubuntu%20Environment%20%7C%20SSH%20Access%20%7C%20Pterodactyl&descAlignY=72&descSize=14" width="100%" alt="BARZ VPS Banner"/>
+  
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=F5C542&center=true&vCenter=true&width=600&lines=Your+Linux+Environment%2C+Anywhere.;Powered+by+Ubuntu+%2B+PRoot+%2B+Node.js.;Built+for+Developers+by+BARZ." alt="Typing SVG"/>
+  
+  <br/>
+  
+  *Lingkungan Ubuntu 22.04 LTS dengan akses SSH, berjalan di dalam container Node.js tanpa membutuhkan root asli.*
+  
+  <br/>
+  
+  <a href="https://github.com/barz-dev/vpsviaptero">
+    <img src="https://img.shields.io/badge/GITHUB-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://barz.web.id">
+    <img src="https://img.shields.io/badge/WEBSITE-BARZ-FFD43B?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website"/>
+  </a>
+  
+  <br/><br/>
+  
+  <img src="https://img.shields.io/badge/NODE.JS-18%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/UBUNTU-22.04-E95420?style=flat-square&logo=ubuntu&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SSH2-ENABLED-black?style=flat-square&logo=gnubash&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PTERODACTYL-COMPATIBLE-0E4688?style=flat-square"/>
+  <img src="https://img.shields.io/badge/ARCH-x86__64-gray?style=flat-square"/>
+  
+  <br/>
+  
+  <sub>Developed with precision by <a href="https://github.com/barz-dev"><b>barz-dev</b></a></sub>
 </div>
 
 ---
 
 <div align="center">
 
-## 📑 TABLE OF CONTENTS
+## 📑 Table of Contents
 
 </div>
 
 | No. | Dokumentasi | Keterangan |
 |:---:|:---|:---|
-| 01 | [Overview](#-overview) | Gambaran proyek |
-| 02 | [Features](#-features) | Fitur utama |
-| 03 | [Architecture](#-architecture) | Arsitektur sistem |
-| 04 | [Requirements](#-requirements) | Persyaratan sistem |
-| 05 | [Installation](#-installation) | Instalasi proyek |
-| 06 | [Pterodactyl Setup](#-pterodactyl-setup) | Pemasangan pada panel |
-| 07 | [SSH Connection](#-ssh-connection) | Koneksi SSH |
-| 08 | [Configuration](#️-configuration) | Pengaturan aplikasi |
-| 09 | [Ubuntu Environment](#-ubuntu-environment) | Penggunaan Ubuntu |
-| 10 | [Recovery System](#️-recovery-system) | Perbaikan otomatis |
-| 11 | [Project Structure](#-project-structure) | Struktur direktori |
-| 12 | [Troubleshooting](#️-troubleshooting) | Pemecahan masalah |
-| 13 | [Limitations](#️-limitations) | Batasan sistem |
-| 14 | [Security](#-security) | Keamanan |
-| 15 | [FAQ](#-faq) | Pertanyaan umum |
-| 16 | [Contributing](#-contributing) | Kontribusi |
-| 17 | [Support](#-support) | Dukungan |
+| 01 | [Overview](#overview) | Gambaran proyek |
+| 02 | [Features](#features) | Fitur utama |
+| 03 | [Architecture](#architecture) | Arsitektur sistem |
+| 04 | [Requirements](#requirements) | Persyaratan sistem |
+| 05 | [Installation](#installation) | Instalasi proyek |
+| 06 | [Pterodactyl Setup](#pterodactyl-setup) | Pemasangan pada panel |
+| 07 | [SSH Connection](#ssh-connection) | Koneksi SSH |
+| 08 | [Configuration](#configuration) | Pengaturan aplikasi |
+| 09 | [Ubuntu Environment](#ubuntu-environment) | Penggunaan Ubuntu |
+| 10 | [Recovery System](#recovery-system) | Perbaikan otomatis |
+| 11 | [Project Structure](#project-structure) | Struktur direktori |
+| 12 | [Troubleshooting](#troubleshooting) | Pemecahan masalah |
+| 13 | [Limitations](#limitations) | Batasan sistem |
+| 14 | [Security](#security) | Keamanan |
+| 15 | [FAQ](#faq) | Pertanyaan umum |
+| 16 | [Contributing](#contributing) | Kontribusi |
+| 17 | [Support](#support) | Dukungan |
 
 ---
 
@@ -54,11 +64,11 @@ Lingkungan Ubuntu 22.04 LTS dengan akses SSH, berjalan di dalam container Node.j
 
 ## 🖥️ Overview
 
-<sub>Gambaran umum proyek</sub>
-
-**BARZ VPS — Your Lightweight Linux Environment.**
+*Gambaran umum proyek*
 
 </div>
+
+**BARZ VPS** — *Your Lightweight Linux Environment.*
 
 BARZ VPS adalah proyek lingkungan Linux berbasis **Ubuntu 22.04 LTS** yang dirancang untuk berjalan di dalam container Node.js, khususnya pada layanan hosting berbasis Pterodactyl.
 
@@ -68,7 +78,7 @@ BARZ VPS dibuat untuk menyediakan pengalaman penggunaan terminal Linux yang prak
 
 ### Why BARZ VPS?
 
-<sub>Mengapa menggunakan BARZ VPS?</sub>
+*Mengapa menggunakan BARZ VPS?*
 
 - ✅ Tidak memerlukan VPS khusus.
 - ✅ Tidak memerlukan akses root asli.
@@ -80,9 +90,9 @@ BARZ VPS dibuat untuk menyediakan pengalaman penggunaan terminal Linux yang prak
 - ✅ Penyimpanan lingkungan di direktori proyek.
 
 <div align="center">
-<img src="https://img.shields.io/badge/LIGHTWEIGHT-ENVIRONMENT-222222?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AUTOMATED-INSTALLATION-FFD43B?style=for-the-badge&labelColor=222222"/>
-<img src="https://img.shields.io/badge/REMOTE-SSH-222222?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LIGHTWEIGHT-ENVIRONMENT-222222?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AUTOMATED-INSTALLATION-FFD43B?style=for-the-badge&labelColor=222222"/>
+  <img src="https://img.shields.io/badge/REMOTE-SSH-222222?style=for-the-badge"/>
 </div>
 
 > **Perlu diketahui:** BARZ VPS bukan VPS virtualisasi penuh. Ubuntu berjalan menggunakan PRoot dan tetap mengikuti batasan kernel serta container host.
@@ -93,7 +103,7 @@ BARZ VPS dibuat untuk menyediakan pengalaman penggunaan terminal Linux yang prak
 
 ## ✨ Features
 
-<sub>Fitur dan kemampuan utama</sub>
+*Fitur dan kemampuan utama*
 
 </div>
 
@@ -116,7 +126,7 @@ BARZ VPS dibuat untuk menyediakan pengalaman penggunaan terminal Linux yang prak
 
 ### Included Packages
 
-<sub>Paket bawaan</sub>
+*Paket bawaan*
 
 ```bash
 curl wget git unzip sudo nano vim htop neofetch ghostscript
@@ -128,7 +138,7 @@ curl wget git unzip sudo nano vim htop neofetch ghostscript
 
 🧠 Architecture
 
-<sub>Arsitektur dan cara kerja sistem</sub>
+Arsitektur dan cara kerja sistem
 
 </div>
 
@@ -152,7 +162,7 @@ flowchart TD
 
 Core Components
 
-<sub>Komponen utama</sub>
+Komponen utama
 
 File Fungsi
 download.js Mengunduh dan menyiapkan Ubuntu serta PRoot
@@ -166,7 +176,7 @@ package.json Mengelola dependensi dan startup
 
 📋 Requirements
 
-<sub>Persyaratan sistem</sub>
+Persyaratan sistem
 
 </div>
 
@@ -186,7 +196,7 @@ Storage Cukup untuk Ubuntu dan paket
 
 🚀 Installation
 
-<sub>Panduan instalasi</sub>
+Panduan instalasi
 
 </div>
 
@@ -239,7 +249,7 @@ Contoh informasi setelah server berhasil dijalankan:
 
 🦖 Pterodactyl Setup
 
-<sub>Panduan pemasangan pada panel Pterodactyl</sub>
+Panduan pemasangan pada panel Pterodactyl
 
 </div>
 
@@ -270,9 +280,7 @@ Instalasi pertama membutuhkan waktu lebih lama karena mengunduh Ubuntu rootfs da
 
 🔌 SSH Connection
 
-<sub>Cara menghubungkan perangkat melalui SSH</sub>
-
-<img src="https://img.shields.io/badge/SSH-REMOTE_ACCESS-181717?style=for-the-badge&logo=gnubash&logoColor=white"/>
+Cara menghubungkan perangkat melalui SSH
 
 </div>
 
@@ -309,7 +317,7 @@ ssh root@YOUR_HOST -p YOUR_PORT "uname -a"
 
 ⚙️ Configuration
 
-<sub>Pengaturan aplikasi</sub>
+Pengaturan aplikasi
 
 </div>
 
@@ -338,7 +346,7 @@ Jangan menggunakan password default untuk server publik.
 
 🐧 Ubuntu Environment
 
-<sub>Penggunaan lingkungan Ubuntu</sub>
+Penggunaan lingkungan Ubuntu
 
 </div>
 
@@ -377,7 +385,7 @@ apt remove package-name
 
 ♻️ Recovery System
 
-<sub>Sistem pemeriksaan dan perbaikan</sub>
+Sistem pemeriksaan dan perbaikan
 
 </div>
 
@@ -419,7 +427,7 @@ apt update
 
 📁 Project Structure
 
-<sub>Struktur direktori proyek</sub>
+Struktur direktori proyek
 
 </div>
 
@@ -457,7 +465,7 @@ File hasil instalasi sebaiknya tidak dimasukkan ke Git.
 
 🛠️ Troubleshooting
 
-<sub>Pemecahan masalah</sub>
+Pemecahan masalah
 
 </div>
 
@@ -537,7 +545,7 @@ Perhatian: Data di dalam direktori Ubuntu akan hilang.
 
 ⚠️ Limitations
 
-<sub>Batasan sistem</sub>
+Batasan sistem
 
 </div>
 
@@ -560,7 +568,7 @@ ARM64 ❌ Belum didukung
 
 🔐 Security
 
-<sub>Keamanan sistem</sub>
+Keamanan sistem
 
 </div>
 
@@ -580,7 +588,7 @@ Penting: Hak akses root di dalam PRoot bukan root asli pada host.
 
 ❓ FAQ
 
-<sub>Pertanyaan yang sering diajukan</sub>
+Pertanyaan yang sering diajukan
 
 </div>
 
@@ -632,7 +640,7 @@ Bisa untuk aplikasi yang kompatibel dengan PRoot dan batasan resource host.
 
 🤝 Contributing
 
-<sub>Kontribusi pengembangan</sub>
+Kontribusi pengembangan
 
 </div>
 
@@ -652,7 +660,9 @@ Saat melaporkan bug, sertakan versi Node.js, arsitektur, pesan error, dan log te
 
 🌐 Support
 
-<sub>Dukungan dan informasi pengembang</sub>
+Dukungan dan informasi pengembang
+
+<br/>
 
 <a href="https://github.com/barz-dev">
   <img src="https://img.shields.io/badge/GitHub-barz--dev-181717?style=for-the-badge&logo=github"/>
@@ -682,7 +692,9 @@ BUILT FOR DEVELOPERS. POWERED BY LINUX.
 
 Developed by barz-dev
 
-<sub>© BARZ VPS — All rights reserved according to the applicable project license.</sub>
+<br/>
+
+© BARZ VPS — All rights reserved according to the applicable project license.
 
 <br/>
 
